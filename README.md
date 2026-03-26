@@ -4,17 +4,22 @@ Posts from the [Bare Metal Maximality](https://makeitsonow.substack.com/s/bare-m
 
 > Internal Power training, martial arts philosophy, and more.
 
-115 posts · March 2025 – March 2026
+120 posts · March 2025 – March 2026
 
 ## Posts
 
 | Date | Title | Access |
 |------|-------|--------|
+| 2026-03-26 | [Iron in Silk](posts/2026-03-26-iron-in-silk.md) | paid |
 | 2026-03-25 | [Get Your Flying Done Now](posts/2026-03-25-get-your-flying-done-now.md) | free |
 | 2026-03-25 | [Dieoff.com](posts/2026-03-25-dieoffcom.md) | free |
+| 2026-03-23 | [IP-Maxxing: Nishino Squat 10x](posts/2026-03-23-ip-maxxing-nishino-squat-10x.md) | paid |
+| 2026-03-22 | [The Stages of IP Experience](posts/2026-03-22-the-stages-of-ip-experience.md) | paid |
 | 2026-03-20 | ['You are logged in as Jeffrey Epstein'](posts/2026-03-20-you-are-logged-in-as-jeffrey-epstein.md) | free |
 | 2026-03-20 | [KPI: 93.75% Reduction](posts/2026-03-20-kpi-9375-reduction.md) | free |
 | 2026-03-20 | [Case, Cluster, Bang](posts/2026-03-20-case-cluster-bang.md) | free |
+| 2026-03-18 | [Tortoise Trajectory](posts/2026-03-18-tortoise-trajectory.md) | paid |
+| 2026-03-17 | [The Attention in Tension](posts/2026-03-17-the-attention-in-tension.md) | paid |
 | 2026-03-13 | [Internal Power Intensive: California Seminar, June 6-7 2026](posts/2026-03-13-internal-power-intensive-california.md) | free |
 | 2026-03-12 | [Retrace Your Steps](posts/2026-03-12-retrace-your-steps.md) | free |
 | 2026-03-08 | [Internal Immersion Intensive - June, 2026](posts/2026-03-08-internal-immersion-intensive-june.md) | free |
