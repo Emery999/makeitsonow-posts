@@ -2,6 +2,7 @@
 
 **Date:** 2025-09-25  
 **Access:** free  
+**Tags:** PERKS  
 **URL:** https://makeitsonow.substack.com/p/paid-sub-super-perk
 
 ---

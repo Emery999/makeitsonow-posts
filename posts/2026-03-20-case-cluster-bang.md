@@ -2,6 +2,7 @@
 
 **Date:** 2026-03-20  
 **Access:** free  
+**Tags:** Special  
 **URL:** https://makeitsonow.substack.com/p/case-cluster-bang
 
 ---

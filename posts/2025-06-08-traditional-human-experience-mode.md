@@ -2,6 +2,7 @@
 
 **Date:** 2025-06-08  
 **Access:** free  
+**Tags:** AI  
 **URL:** https://makeitsonow.substack.com/p/traditional-human-experience-mode
 
 ---

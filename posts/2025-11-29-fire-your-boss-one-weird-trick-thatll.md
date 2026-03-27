@@ -2,6 +2,7 @@
 
 **Date:** 2025-11-29  
 **Access:** free  
+**Tags:** AI  
 **URL:** https://makeitsonow.substack.com/p/fire-your-boss-one-weird-trick-thatll
 
 ---

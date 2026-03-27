@@ -2,6 +2,7 @@
 
 **Date:** 2025-04-06  
 **Access:** free  
+**Tags:** Tai Chi  
 **URL:** https://makeitsonow.substack.com/p/narrow-squeak-automaticity-quotient
 
 ---

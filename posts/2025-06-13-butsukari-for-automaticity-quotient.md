@@ -2,6 +2,7 @@
 
 **Date:** 2025-06-13  
 **Access:** free  
+**Tags:** Tai Chi  
 **URL:** https://makeitsonow.substack.com/p/butsukari-for-automaticity-quotient
 
 ---

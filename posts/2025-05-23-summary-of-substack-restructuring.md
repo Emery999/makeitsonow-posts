@@ -2,6 +2,7 @@
 
 **Date:** 2025-05-23  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/summary-of-substack-restructuring
 
 ---

@@ -2,6 +2,7 @@
 
 **Date:** 2025-05-21  
 **Access:** free  
+**Tags:** Special  
 **URL:** https://makeitsonow.substack.com/p/bare-metal-minimality-listed
 
 ---

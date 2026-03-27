@@ -2,6 +2,7 @@
 
 **Date:** 2026-01-12  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/drawing-dead
 
 ---

@@ -2,6 +2,7 @@
 
 **Date:** 2025-04-18  
 **Access:** free  
+**Tags:** Special  
 **URL:** https://makeitsonow.substack.com/p/new-book-may-2025-bare-metal-minimality
 
 ---

@@ -2,6 +2,7 @@
 
 **Date:** 2025-07-25  
 **Access:** free  
+**Tags:** AI  
 **URL:** https://makeitsonow.substack.com/p/creep-factor-10
 
 ---

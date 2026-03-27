@@ -2,6 +2,7 @@
 
 **Date:** 2025-10-24  
 **Access:** free  
+**Tags:** AI  
 **URL:** https://makeitsonow.substack.com/p/another-600k-bite-the-dust
 
 ---

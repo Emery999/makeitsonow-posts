@@ -2,6 +2,7 @@
 
 **Date:** 2025-08-21  
 **Access:** free  
+**Tags:** Systema  
 **URL:** https://makeitsonow.substack.com/p/systema-heart-control
 
 ---

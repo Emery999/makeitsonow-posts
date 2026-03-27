@@ -2,6 +2,7 @@
 
 **Date:** 2025-04-05  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/money-for-nothing
 
 ---

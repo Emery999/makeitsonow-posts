@@ -2,6 +2,7 @@
 
 **Date:** 2025-09-08  
 **Access:** free  
+**Tags:** AI  
 **URL:** https://makeitsonow.substack.com/p/ai-futurist-dont-make-me-laugh
 
 ---

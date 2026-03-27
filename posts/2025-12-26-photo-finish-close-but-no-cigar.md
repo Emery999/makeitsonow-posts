@@ -2,6 +2,7 @@
 
 **Date:** 2025-12-26  
 **Access:** free  
+**Tags:** Tai Chi  
 **URL:** https://makeitsonow.substack.com/p/photo-finish-close-but-no-cigar
 
 ---

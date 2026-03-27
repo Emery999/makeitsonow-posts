@@ -2,6 +2,7 @@
 
 **Date:** 2026-03-25  
 **Access:** free  
+**Tags:** Special  
 **URL:** https://makeitsonow.substack.com/p/dieoffcom
 
 ---

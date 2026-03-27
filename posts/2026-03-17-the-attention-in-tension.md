@@ -2,6 +2,7 @@
 
 **Date:** 2026-03-17  
 **Access:** paid  
+**Tags:** Yoga  
 **URL:** https://makeitsonow.substack.com/p/the-attention-in-tension
 
 ---

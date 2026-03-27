@@ -2,6 +2,7 @@
 
 **Date:** 2025-09-18  
 **Access:** free  
+**Tags:** Yoga  
 **URL:** https://makeitsonow.substack.com/p/whatll-it-be
 
 ---

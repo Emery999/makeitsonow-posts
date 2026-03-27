@@ -2,6 +2,7 @@
 
 **Date:** 2025-05-25  
 **Access:** free  
+**Tags:** Mantis  
 **URL:** https://makeitsonow.substack.com/p/seven-lives-for-the-emperor
 
 ---

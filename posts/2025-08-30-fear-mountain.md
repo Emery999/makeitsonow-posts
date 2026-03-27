@@ -2,6 +2,7 @@
 
 **Date:** 2025-08-30  
 **Access:** free  
+**Tags:** Special  
 **URL:** https://makeitsonow.substack.com/p/fear-mountain
 
 ---

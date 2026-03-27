@@ -2,6 +2,7 @@
 
 **Date:** 2025-04-14  
 **Access:** free  
+**Tags:** AI  
 **URL:** https://makeitsonow.substack.com/p/ainfinity-and-beyond
 
 ---

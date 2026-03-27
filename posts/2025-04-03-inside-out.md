@@ -2,6 +2,7 @@
 
 **Date:** 2025-04-03  
 **Access:** free  
+**Tags:** Tai Chi  
 **URL:** https://makeitsonow.substack.com/p/inside-out
 
 ---

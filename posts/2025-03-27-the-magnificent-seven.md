@@ -2,6 +2,7 @@
 
 **Date:** 2025-03-27  
 **Access:** free  
+**Tags:** Tai Chi  
 **URL:** https://makeitsonow.substack.com/p/the-magnificent-seven
 
 ---

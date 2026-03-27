@@ -2,6 +2,7 @@
 
 **Date:** 2025-10-30  
 **Access:** free  
+**Tags:** Tai Chi  
 **URL:** https://makeitsonow.substack.com/p/battle-royale-the-triumph-of-the
 
 ---

@@ -2,6 +2,7 @@
 
 **Date:** 2025-11-30  
 **Access:** free  
+**Tags:** Tai Chi  
 **URL:** https://makeitsonow.substack.com/p/qi-gong-vs-tai-chi-f60
 
 ---

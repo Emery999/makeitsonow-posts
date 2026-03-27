@@ -2,6 +2,7 @@
 
 **Date:** 2025-07-31  
 **Access:** free  
+**Tags:** Tai Chi  
 **URL:** https://makeitsonow.substack.com/p/scaling-laws-for-ip-cultivation
 
 ---

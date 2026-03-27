@@ -2,6 +2,7 @@
 
 **Date:** 2025-12-03  
 **Access:** free  
+**Tags:** Yoga  
 **URL:** https://makeitsonow.substack.com/p/spiritual-leapfrog
 
 ---

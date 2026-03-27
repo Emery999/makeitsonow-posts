@@ -2,6 +2,7 @@
 
 **Date:** 2025-08-20  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/what-is-truth
 
 ---

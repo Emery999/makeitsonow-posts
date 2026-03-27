@@ -2,6 +2,7 @@
 
 **Date:** 2025-12-15  
 **Access:** free  
+**Tags:** AI  
 **URL:** https://makeitsonow.substack.com/p/meta-is-dead-snail-roadkill-on-the
 
 ---

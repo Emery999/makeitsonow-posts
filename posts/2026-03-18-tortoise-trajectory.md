@@ -2,6 +2,7 @@
 
 **Date:** 2026-03-18  
 **Access:** paid  
+**Tags:** Tortoise  
 **URL:** https://makeitsonow.substack.com/p/tortoise-trajectory
 
 ---

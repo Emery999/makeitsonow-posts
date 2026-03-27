@@ -2,6 +2,7 @@
 
 **Date:** 2025-05-30  
 **Access:** free  
+**Tags:** AI  
 **URL:** https://makeitsonow.substack.com/p/ai-double-switchback
 
 ---

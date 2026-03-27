@@ -2,6 +2,7 @@
 
 **Date:** 2025-05-22  
 **Access:** free  
+**Tags:** AI  
 **URL:** https://makeitsonow.substack.com/p/no-googles-ai-aint-all-that-just
 
 ---

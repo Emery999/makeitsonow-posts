@@ -2,6 +2,7 @@
 
 **Date:** 2025-12-30  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/knocking-on-heavens-door
 
 ---

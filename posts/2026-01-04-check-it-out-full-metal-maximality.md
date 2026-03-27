@@ -2,6 +2,7 @@
 
 **Date:** 2026-01-04  
 **Access:** free  
+**Tags:** PERKS  
 **URL:** https://makeitsonow.substack.com/p/check-it-out-full-metal-maximality
 
 ---

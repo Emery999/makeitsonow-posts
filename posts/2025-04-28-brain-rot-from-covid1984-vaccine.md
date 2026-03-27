@@ -2,6 +2,7 @@
 
 **Date:** 2025-04-28  
 **Access:** free  
+**Tags:** Special  
 **URL:** https://makeitsonow.substack.com/p/brain-rot-from-covid1984-vaccine
 
 ---

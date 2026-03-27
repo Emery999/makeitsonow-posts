@@ -2,6 +2,7 @@
 
 **Date:** 2025-05-28  
 **Access:** free  
+**Tags:** AI  
 **URL:** https://makeitsonow.substack.com/p/i-am-the-apex-pre-cog
 
 ---

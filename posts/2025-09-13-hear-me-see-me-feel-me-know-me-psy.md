@@ -2,6 +2,7 @@
 
 **Date:** 2025-09-13  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/hear-me-see-me-feel-me-know-me-psy
 
 ---

@@ -2,6 +2,7 @@
 
 **Date:** 2025-08-12  
 **Access:** free  
+**Tags:** Yoga  
 **URL:** https://makeitsonow.substack.com/p/what-is-yogas-perfect-objective-function
 
 ---

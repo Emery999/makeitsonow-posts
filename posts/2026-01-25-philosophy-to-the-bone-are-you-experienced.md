@@ -2,6 +2,7 @@
 
 **Date:** 2026-01-25  
 **Access:** free  
+**Tags:** Tai Chi  
 **URL:** https://makeitsonow.substack.com/p/philosophy-to-the-bone-are-you-experienced
 
 ---

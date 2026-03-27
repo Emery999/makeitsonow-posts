@@ -2,6 +2,7 @@
 
 **Date:** 2025-07-22  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/the-orgasmic-defense
 
 ---

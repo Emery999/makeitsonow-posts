@@ -2,6 +2,7 @@
 
 **Date:** 2025-12-04  
 **Access:** free  
+**Tags:** AI  
 **URL:** https://makeitsonow.substack.com/p/ai-is-sentient-and-conscious
 
 ---

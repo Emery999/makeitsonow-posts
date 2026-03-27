@@ -2,6 +2,7 @@
 
 **Date:** 2025-03-19  
 **Access:** free  
+**Tags:** ALTERNATE  
 **URL:** https://makeitsonow.substack.com/p/reel-and-strobe
 
 ---

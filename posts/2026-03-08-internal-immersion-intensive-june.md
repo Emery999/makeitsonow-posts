@@ -2,6 +2,7 @@
 
 **Date:** 2026-03-08  
 **Access:** free  
+**Tags:** PERKS  
 **URL:** https://makeitsonow.substack.com/p/internal-immersion-intensive-june
 
 ---

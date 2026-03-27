@@ -2,6 +2,7 @@
 
 **Date:** 2025-06-09  
 **Access:** free  
+**Tags:** Yoga  
 **URL:** https://makeitsonow.substack.com/p/zero-point-yoga
 
 ---

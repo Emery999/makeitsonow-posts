@@ -2,6 +2,7 @@
 
 **Date:** 2025-11-12  
 **Access:** free  
+**Tags:** Tai Chi  
 **URL:** https://makeitsonow.substack.com/p/the-goat-of-mindfulness
 
 ---

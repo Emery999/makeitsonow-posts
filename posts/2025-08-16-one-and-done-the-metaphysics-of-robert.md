@@ -2,6 +2,7 @@
 
 **Date:** 2025-08-16  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/one-and-done-the-metaphysics-of-robert
 
 ---

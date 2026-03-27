@@ -2,6 +2,7 @@
 
 **Date:** 2025-12-14  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/street-real-metaphysics-trick-or-1ba
 
 ---

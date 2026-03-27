@@ -2,6 +2,7 @@
 
 **Date:** 2025-04-13  
 **Access:** free  
+**Tags:** PERKS  
 **URL:** https://makeitsonow.substack.com/p/final-countdown
 
 ---

@@ -2,6 +2,7 @@
 
 **Date:** 2025-03-31  
 **Access:** free  
+**Tags:** Systema  
 **URL:** https://makeitsonow.substack.com/p/we-want-more-more-war
 
 ---

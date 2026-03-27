@@ -2,6 +2,7 @@
 
 **Date:** 2026-03-03  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/kiss-me-hard-before-you-go
 
 ---

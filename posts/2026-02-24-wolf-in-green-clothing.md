@@ -2,6 +2,7 @@
 
 **Date:** 2026-02-24  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/wolf-in-green-clothing
 
 ---

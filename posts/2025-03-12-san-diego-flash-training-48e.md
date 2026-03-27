@@ -2,6 +2,7 @@
 
 **Date:** 2025-03-12  
 **Access:** free  
+**Tags:** Chopstick Drill  
 **URL:** https://makeitsonow.substack.com/p/san-diego-flash-training-48e
 
 ---

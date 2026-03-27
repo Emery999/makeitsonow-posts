@@ -2,6 +2,7 @@
 
 **Date:** 2025-05-11  
 **Access:** free  
+**Tags:** AI  
 **URL:** https://makeitsonow.substack.com/p/el-arma-secreta-de-la-humanidad
 
 ---

@@ -2,6 +2,7 @@
 
 **Date:** 2025-08-18  
 **Access:** free  
+**Tags:** Systema  
 **URL:** https://makeitsonow.substack.com/p/off-the-charts-vladimir-vasiliev
 
 ---

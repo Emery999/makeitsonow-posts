@@ -2,6 +2,7 @@
 
 **Date:** 2025-09-18  
 **Access:** free  
+**Tags:** AI  
 **URL:** https://makeitsonow.substack.com/p/same-thing-but-with-gpt5
 
 ---

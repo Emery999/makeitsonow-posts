@@ -2,6 +2,7 @@
 
 **Date:** 2025-10-15  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/drugs-anyone
 
 ---

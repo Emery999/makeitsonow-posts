@@ -2,6 +2,7 @@
 
 **Date:** 2026-03-26  
 **Access:** paid  
+**Tags:** Silk Reeling  
 **URL:** https://makeitsonow.substack.com/p/iron-in-silk
 
 ---

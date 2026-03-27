@@ -2,6 +2,7 @@
 
 **Date:** 2026-01-31  
 **Access:** free  
+**Tags:** Yoga  
 **URL:** https://makeitsonow.substack.com/p/not-without
 
 ---

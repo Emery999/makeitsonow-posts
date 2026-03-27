@@ -2,6 +2,7 @@
 
 **Date:** 2025-08-01  
 **Access:** free  
+**Tags:** Yoga  
 **URL:** https://makeitsonow.substack.com/p/fascist-yoga
 
 ---

@@ -2,6 +2,7 @@
 
 **Date:** 2025-11-09  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/empty-is-the-world-aca
 
 ---

@@ -2,6 +2,7 @@
 
 **Date:** 2025-03-11  
 **Access:** free  
+**Tags:** PERKS  
 **URL:** https://makeitsonow.substack.com/p/san-diego-flash-training
 
 ---

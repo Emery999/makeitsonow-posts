@@ -2,6 +2,7 @@
 
 **Date:** 2026-03-22  
 **Access:** paid  
+**Tags:** Tai Chi  
 **URL:** https://makeitsonow.substack.com/p/the-stages-of-ip-experience
 
 ---

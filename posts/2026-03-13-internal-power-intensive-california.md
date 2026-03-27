@@ -2,6 +2,7 @@
 
 **Date:** 2026-03-13  
 **Access:** free  
+**Tags:** PERKS  
 **URL:** https://makeitsonow.substack.com/p/internal-power-intensive-california
 
 ---

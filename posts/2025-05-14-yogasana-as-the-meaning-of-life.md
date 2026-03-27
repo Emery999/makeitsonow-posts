@@ -2,6 +2,7 @@
 
 **Date:** 2025-05-14  
 **Access:** free  
+**Tags:** Yoga  
 **URL:** https://makeitsonow.substack.com/p/yogasana-as-the-meaning-of-life
 
 ---

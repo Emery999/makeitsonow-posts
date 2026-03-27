@@ -2,6 +2,7 @@
 
 **Date:** 2025-05-22  
 **Access:** free  
+**Tags:** Special  
 **URL:** https://makeitsonow.substack.com/p/bare-metal-maximality
 
 ---

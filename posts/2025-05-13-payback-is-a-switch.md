@@ -2,6 +2,7 @@
 
 **Date:** 2025-05-13  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/payback-is-a-switch
 
 ---

@@ -2,6 +2,7 @@
 
 **Date:** 2025-09-25  
 **Access:** free  
+**Tags:** UNCLASSIFIED  
 **URL:** https://makeitsonow.substack.com/p/the-shared-secret-of-energy-healing
 
 ---

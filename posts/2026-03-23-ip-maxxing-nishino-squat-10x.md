@@ -2,6 +2,7 @@
 
 **Date:** 2026-03-23  
 **Access:** paid  
+**Tags:** Nishino  
 **URL:** https://makeitsonow.substack.com/p/ip-maxxing-nishino-squat-10x
 
 ---
